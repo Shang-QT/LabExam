@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "174490071018",
+    "project_id": "ndlabexam-76166",
+    "storage_bucket": "ndlabexam-76166.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174490071018:android:e59d8a191d80d9544b0c93",
+        "android_client_info": {
+          "package_name": "com.example.felecilda_lab3_exam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "174490071018-i7t3b31s4nnrel7oulisg12hvfmckqc6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTNmkSYO3RlOKXeoHqcjqyKPnYiiQfHw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "174490071018-i7t3b31s4nnrel7oulisg12hvfmckqc6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "174490071018-83nisgvr759a2mg5r7hm5m6dtecad05h.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.felecildaLab3Exam"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
